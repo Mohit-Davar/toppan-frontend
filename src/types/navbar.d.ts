@@ -1,0 +1,3 @@
+type NavbarRootProps = {
+    children: ReactNode;
+};
